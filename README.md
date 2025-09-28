@@ -1,2 +1,4 @@
 # SIH_2025
 THIS IS THE REPOSITORY FOR OUR SMART INDIA HACKATHON PROJECT.LET'S MAKE IT HAPPEN!!!
+# Cloning the repository
+Hey guys wish me luck !!!!!
